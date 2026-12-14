@@ -1,46 +1,53 @@
-# Awesome-Corporate-Travel-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Corporate Travel Management — Business Travel Booking, Policy Compliance, Duty of Care & Expense Automation" width="100%" />
+</p>
 
-## Top Corporate Travel Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Travel-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Travel-Management?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Travel-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# ✈️ Awesome Corporate Travel Management
 
+## 🌍 Top Corporate Travel Management, Business Travel & Expense Automation Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Business Travel Booking, Policy Compliance, Duty of Care, Itinerary Tracking & Travel Expense Automation*  
+**Curated List of SaaS Corporate Travel Platforms & Open-Source GitHub Projects**  
+*Focused on Business Travel Booking, Travel Policy Compliance, Duty of Care, Itinerary Tracking, Corporate Cards & Automated Travel Expense Management*  
 
 **Last updated: December 2026**
 
+This repository tracks the leading **SaaS corporate travel management platforms** and **open-source GitHub projects** for **Business Travel Management**. These tools streamline corporate flight, hotel, rail, and ground transportation bookings, enforce dynamic travel spend policies and pre-trip approvals, track traveler duty-of-care locations, and automate per-diem and receipt reconciliation.
 
+**Leading SaaS Platforms** include SAP Concur, Rippling Travel, Navan, Ramp Travel, Egencia, Brex Travel, TravelPerk, Spotnana, Capital One Business Travel (formerly Lola.com), and AmTrav.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Corporate Travel Management**. These tools streamline flight, hotel, rail, and ground transportation bookings, enforce dynamic travel spend policies and pre-trip approvals, track traveler duty-of-care locations, and automate per-diem and receipt reconciliation.
+**Open-Source Emphasis**: Dedicated open-source corporate-TMC-only repositories are uncommon due to airline GDS/NDC ticketing accreditation; therefore, this section highlights open-source workflow automation (`n8n`), BI & spend analytics (`Apache Superset`, `Metabase`), ERP travel & expense modules (`Odoo`, `ERPNext`), receipt/document engines (`Paperless-ngx`), self-hosted itinerary & location trackers (`Dawarich`, `AdventureLog`, `OwnTracks`), and NDC/GDS travel APIs (`Amadeus SDKs`) — ideal for travel-tech builders, operations teams, and developers creating transparent corporate travel workflows.
 
+Contributions welcome! Open a PR to add or update entries.
 
+---
 
-**Examples** include Rippling Travel, Navan, TravelPerk, SAP Concur, Brex Travel, Ramp Travel, Egencia, Spotnana, AmTrav, and Lola.com (the category leaders). 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
-**Open-source emphasis**: Dedicated open-source corporate-TMC-only repositories are uncommon due to airline GDS/NDC ticketing accreditation; therefore, this section is heavily expanded with open-source travel & itinerary managers (`AdventureLog`, `Wanderer`, `TripIt-style self-hosted trackers`), NDC/GDS flight & hotel booking APIs (`Duffel / Amadeus open SDKs`), ERP travel request & per-diem modules (`ERPNext`, `Odoo`), and receipt/expense engines (`Receipt Wrangler`, `Paperless-ngx`, `Expensify App`) — ideal for travel-tech builders, operations teams, and developers creating transparent corporate travel workflows.
+## 📊 Sector Overview & Market Dynamics
 
+The global **Corporate Travel Management** sector is estimated at **$1.4 trillion to $1.6 trillion** in annual business travel spend, with the dedicated corporate travel & expense management software market valued at **$12B–$15B+** and growing steadily as companies adopt AI-driven booking and automated spend controls. The market is **moderately fragmented**—legacy global TMCs (SAP Concur, Amex GBT/Egencia, CWT) still hold significant enterprise share, while modern cloud-native and fintech-led platforms (Navan, TravelPerk, Ramp, Brex, Rippling) aggressively capture SMB and mid-market demand through unified corporate cards and zero-fee booking models.
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 💼 SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -55,156 +62,98 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Lola.com (Acquired by Capital One)](https://capitalone.com)** | Agile corporate travel and expense management pioneer known for mobile-first booking, simple budget caps, and automated itinerary alerts (whose team/tech now powers Capital One Business travel tools). | Legacy Lola mid-tier started ~$250/month; now Capital One Business Travel is $0/month (no booking fees) for eligible cardholders. | Free forever for eligible Capital One business cardholders (requires an active Capital One business card; no standalone free trial). | $100M+ peak valuation prior to Capital One acquisition |
 | **[AmTrav](https://amtrav.com)** | Full-service business travel platform uniting online booking, unused ticket credit tracking, live travel advisor support, and centralized billing. | Flexible monthly management subscription or pay-per-trip model (Value/Premium/Enterprise via quote; no setup fees). | Time-bound free trial/test environment for prospective corporate clients; no permanent free tier. | Private (1,000+ corporate clients; revenue/valuation undisclosed) |
 
+---
 
+## 🔓 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending). Click any star badge to view its stargazers.*
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Workflow automation platform ideal for parsing flight/hotel confirmation emails, triggering Slack travel alerts, and syncing expense receipts to ERPs.
 
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise data exploration and visualization platform for building executive travel spend, advance-booking compliance, and carbon footprint dashboards.
 
-- **[ERPNext (Frappe Travel & Expense Management)](https://github.com)**  
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source ERP enabling pre-trip travel approval workflows, mobile OCR receipt scanning, multi-currency per-diem calculations, and manager sign-offs.
 
-  Full-featured open-source HR and ERP suite supporting employee travel requests, itinerary approvals, travel advance payouts, per-diem claims, and double-entry accounting.
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Self-hosted BI and analytics tool for tracking department travel budgets, booking lead times, and Scope 3 business travel emissions.
 
-
-
-- **[Odoo (Expenses & Fleet/Travel Workflows)](https://github.com)**  
-
-  Modular open-source business platform enabling pre-trip travel approval workflows, mobile OCR receipt scanning, multi-currency per-diem calculations, and manager sign-offs.
-
-
-
-- **[Expensify App (NewDot)](https://github.com)**  
-
-  Open-source cross-platform client powering chat-driven travel expense logging, flight/hotel receipt scanning, distance/mileage tracking, and team reimbursements.
-
-
-
-- **[AdventureLog](https://github.com)**  
-
-  Self-hosted travel planner and trip documentation platform featuring interactive maps, multi-leg itinerary organization, lodging details, and collaborative trip sharing.
-
-
-
-- **[Dawarich](https://github.com)**  
-
-  Self-hosted location history and travel timeline tracker providing private, sovereign trip logging and geographic analytics without third-party cloud tracking.
-
-
-
-- **[OwnTracks](https://github.com)**  
-
-  Open-source privacy-first location tracking system adaptable for opt-in employee duty-of-care check-ins and emergency safety monitoring during international business travel.
-
-
-
-- **[Receipt Wrangler](https://github.com)**  
-
-  Self-hosted receipt capture and expense tracking web application featuring OCR receipt scanning and structured categorization for hotel, airfare, and meal receipts.
-
-
-
-- **[Paperless-ngx](https://github.com)**  
-
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted OCR document management system using Tesseract and ML auto-tagging to archive e-tickets, hotel folios, boarding passes, and VAT invoices.
 
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source HR and ERP suite supporting employee travel requests, itinerary approvals, travel advance payouts, per-diem claims, and double-entry accounting.
 
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+  Local-first, privacy-focused personal and small-team budget manager adaptable for tracking project-based travel allowances and per-diem allocations.
 
-- **[OpenTripPlanner](https://github.com)**  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  Self-hosted financial manager supporting multi-currency expense tracking, corporate card reconciliation, and custom travel budget rules.
 
-  Open-source multi-modal trip planning engine combining GTFS transit schedules and OpenStreetMap data for door-to-door ground transportation routing.
+- **[Dawarich](https://github.com/Freika/dawarich)** [![GitHub stars](https://img.shields.io/github/stars/Freika/dawarich?style=social&color=white)](https://github.com/Freika/dawarich/stargazers)  
+  Self-hosted location history and travel timeline tracker providing private, sovereign trip logging and geographic analytics without third-party cloud tracking.
 
+- **[Expensify App (NewDot)](https://github.com/Expensify/App)** [![GitHub stars](https://img.shields.io/github/stars/Expensify/App?style=social&color=white)](https://github.com/Expensify/App/stargazers)  
+  Open-source cross-platform client powering chat-driven travel expense logging, flight/hotel receipt scanning, distance/mileage tracking, and team reimbursements.
 
+- **[AdventureLog](https://github.com/seanmorley15/AdventureLog)** [![GitHub stars](https://img.shields.io/github/stars/seanmorley15/AdventureLog?style=social&color=white)](https://github.com/seanmorley15/AdventureLog/stargazers)  
+  Self-hosted travel planner and trip documentation platform featuring interactive maps, multi-leg itinerary organization, lodging details, and collaborative trip sharing.
 
-- **[Amadeus Open Source SDKs (Node / Python / Java)](https://github.com)**  
+- **[OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner)** [![GitHub stars](https://img.shields.io/github/stars/opentripplanner/OpenTripPlanner?style=social&color=white)](https://github.com/opentripplanner/OpenTripPlanner/stargazers)  
+  Multi-modal trip planning engine for rail, transit, and ground transportation routing across corporate campuses and regional business travel.
 
-  Official open-source developer SDKs and sample apps for integrating live flight search, seat maps, hotel availability, and airport transfer APIs into custom booking portals.
+- **[Carbone](https://github.com/carboneio/carbone)** [![GitHub stars](https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white)](https://github.com/carboneio/carbone/stargazers)  
+  Open-source document generator for producing standardized PDF travel itineraries, visa invitation letters, and expense summary packets.
 
+- **[OwnTracks Recorder](https://github.com/owntracks/recorder)** [![GitHub stars](https://img.shields.io/github/stars/owntracks/recorder?style=social&color=white)](https://github.com/owntracks/recorder/stargazers)  
+  Open-source privacy-first location tracking system adaptable for opt-in employee duty-of-care check-ins and emergency safety monitoring during international business travel.
 
+- **[Cloud Carbon Footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint)** [![GitHub stars](https://img.shields.io/github/stars/cloud-carbon-footprint/cloud-carbon-footprint?style=social&color=white)](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint/stargazers)  
+  Open-source emissions measurement framework adaptable for ESG reporting and Scope 3 sustainability analytics.
 
-- **[Duffel Open Source API Clients](https://github.com)**  
+- **[Amadeus Python SDK](https://github.com/amadeus4dev/amadeus-python)** [![GitHub stars](https://img.shields.io/github/stars/amadeus4dev/amadeus-python?style=social&color=white)](https://github.com/amadeus4dev/amadeus-python/stargazers)  
+  Official open-source Python SDK for integrating live flight search, hotel offers, and airport/city lookup APIs into custom corporate travel portals.
 
-  Open-source client libraries and UI components for building modern, direct-NDC airline search, booking, and seat-selection workflows.
-
-
-
-- **[Skyscanner Backpack Design System](https://github.com)**  
-
-  Open-source travel UI component library built for web, iOS, and Android travel booking interfaces, date pickers, and itinerary cards.
-
-
-
-- **[n8n](https://github.com)**  
-
-  Workflow automation engine for parsing emailed airline/hotel confirmation PDFs, routing pre-trip budget approvals in Slack/Teams, and syncing expenses to ERPs.
-
-
-
-- **[Budibase](https://github.com)** & **[Appsmith](https://github.com)**  
-
-  Open-source low-code internal app builders for creating employee travel request portals, per-diem rate calculators, and unused-ticket credit trackers.
-
-
-
-- **[NocoDB](https://github.com)** & **[Baserow](https://github.com)**  
-
-  Open-source no-code relational database workspaces for managing corporate travel policies, preferred hotel directories, visa/passport renewal logs, and event group travel.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Firefly III](https://github.com)** for multi-currency travel expense categorization, foreign-exchange rate tracking, and trip budget envelopes.
-
-- **[Cloud Carbon Footprint](https://github.com)** and **[Climatiq Open Emission Factors DB](https://github.com)** for calculating Scope 3 business travel air/rail/hotel CO2e emissions.
-
-- **[Apache Superset](https://github.com)** and **[Metabase](https://github.com)** for building executive travel spend, advance-booking compliance, and carbon footprint dashboards.
-
-- **[Carbone](https://github.com)** for generating standardized PDF travel itineraries, visa invitation letters, and expense summary packets.
-
-- Many community **Email-to-JSON Itinerary Parsers** and **Local LLM** pipelines for extracting flight numbers, PNRs, and hotel dates from confirmation emails.
-
-
-
-**Frameworks for building custom systems**: Combine **Frappe HR / Odoo** (pre-trip approvals & per-diem accounting), **Amadeus / Duffel SDKs** (live flight/hotel search), **n8n** (itinerary email parsing & Slack alerts), **Paperless-ngx / Receipt Wrangler** (VAT folio & receipt capture), and **Metabase** (travel spend & Scope 3 analytics) for a sovereign Corporate Travel Management stack.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- Corporate travel management involves strict duty-of-care obligations, airline ticketing regulations (IATA/ARC), cross-border VAT reclaim rules, and regional per-diem tax limits (such as IRS Publication 463 / GSA rates in the US).
-
-- Self-hosted open-source travel tools store sensitive employee PII, passport/visa details, and real-time location data; enforce encryption at rest, opt-in privacy controls, and strict RBAC.
-
-
+**Building a Custom Stack**: Combine **ERPNext / Odoo** (pre-trip approvals & per-diem accounting), **Amadeus SDK** (live flight/hotel search), **n8n** (itinerary email parsing & Slack alerts), **Paperless-ngx** (VAT folio & receipt capture), and **Metabase / Superset** (travel spend & Scope 3 analytics) for a sovereign Corporate Travel Management stack.
 
 ---
 
+## 🤝 How to Contribute
 
+1. Fork the repository.
+2. Add or edit entries in `README.md` (follow the existing table/list format).
+3. Include: name, official link, concise description, and pricing/free-tier or GitHub star badge details.
+4. Submit a Pull Request with a short explanation.
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Corporate travel management involves strict duty-of-care obligations, airline ticketing regulations (IATA/ARC), cross-border VAT reclaim rules, and regional per-diem tax limits (such as IRS Publication 463 / GSA rates in the US).
+- Self-hosted open-source travel tools store sensitive employee PII, passport/visa details, and real-time location data; enforce encryption at rest, opt-in privacy controls, and strict RBAC.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Corporate-Travel-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Corporate-Travel-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Corporate Travel Management**! 🙏  
+If you found this curated list helpful:
+- ⭐ **Star** this repository
+- 🍴 **Fork** it to customize for your organization
+- 📢 **Share** it with travel managers, finance teams, and travel-tech builders
+
+☕ **[Buy Me a Coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
 
 **Made for travel managers, operations leaders, finance teams, and travel-tech developers.**  
-
 Let's make corporate travel management more transparent, flexible, and open.
