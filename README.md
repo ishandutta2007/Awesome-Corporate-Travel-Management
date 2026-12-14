@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Travel-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Travel-Management?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Travel-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Travel-Management?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Corporate-Travel-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -66,54 +66,54 @@ The global **Corporate Travel Management** sector is estimated at **$1.4 trillio
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view its stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform ideal for parsing flight/hotel confirmation emails, triggering Slack travel alerts, and syncing expense receipts to ERPs.
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise data exploration and visualization platform for building executive travel spend, advance-booking compliance, and carbon footprint dashboards.
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP enabling pre-trip travel approval workflows, mobile OCR receipt scanning, multi-currency per-diem calculations, and manager sign-offs.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Self-hosted BI and analytics tool for tracking department travel budgets, booking lead times, and Scope 3 business travel emissions.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted OCR document management system using Tesseract and ML auto-tagging to archive e-tickets, hotel folios, boarding passes, and VAT invoices.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source HR and ERP suite supporting employee travel requests, itinerary approvals, travel advance payouts, per-diem claims, and double-entry accounting.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, privacy-focused personal and small-team budget manager adaptable for tracking project-based travel allowances and per-diem allocations.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted financial manager supporting multi-currency expense tracking, corporate card reconciliation, and custom travel budget rules.
 
-- **[Dawarich](https://github.com/Freika/dawarich)** [![GitHub stars](https://img.shields.io/github/stars/Freika/dawarich?style=social&color=white)](https://github.com/Freika/dawarich/stargazers)  
+- **[Dawarich](https://github.com/Freika/dawarich)** [![GitHub_Stars](https://img.shields.io/github/stars/Freika/dawarich?style=social&color=white)](https://github.com/Freika/dawarich/stargazers)  
   Self-hosted location history and travel timeline tracker providing private, sovereign trip logging and geographic analytics without third-party cloud tracking.
 
-- **[Expensify App (NewDot)](https://github.com/Expensify/App)** [![GitHub stars](https://img.shields.io/github/stars/Expensify/App?style=social&color=white)](https://github.com/Expensify/App/stargazers)  
+- **[Expensify App (NewDot)](https://github.com/Expensify/App)** [![GitHub_Stars](https://img.shields.io/github/stars/Expensify/App?style=social&color=white)](https://github.com/Expensify/App/stargazers)  
   Open-source cross-platform client powering chat-driven travel expense logging, flight/hotel receipt scanning, distance/mileage tracking, and team reimbursements.
 
-- **[AdventureLog](https://github.com/seanmorley15/AdventureLog)** [![GitHub stars](https://img.shields.io/github/stars/seanmorley15/AdventureLog?style=social&color=white)](https://github.com/seanmorley15/AdventureLog/stargazers)  
+- **[AdventureLog](https://github.com/seanmorley15/AdventureLog)** [![GitHub_Stars](https://img.shields.io/github/stars/seanmorley15/AdventureLog?style=social&color=white)](https://github.com/seanmorley15/AdventureLog/stargazers)  
   Self-hosted travel planner and trip documentation platform featuring interactive maps, multi-leg itinerary organization, lodging details, and collaborative trip sharing.
 
-- **[OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner)** [![GitHub stars](https://img.shields.io/github/stars/opentripplanner/OpenTripPlanner?style=social&color=white)](https://github.com/opentripplanner/OpenTripPlanner/stargazers)  
+- **[OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner)** [![GitHub_Stars](https://img.shields.io/github/stars/opentripplanner/OpenTripPlanner?style=social&color=white)](https://github.com/opentripplanner/OpenTripPlanner/stargazers)  
   Multi-modal trip planning engine for rail, transit, and ground transportation routing across corporate campuses and regional business travel.
 
-- **[Carbone](https://github.com/carboneio/carbone)** [![GitHub stars](https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white)](https://github.com/carboneio/carbone/stargazers)  
+- **[Carbone](https://github.com/carboneio/carbone)** [![GitHub_Stars](https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white)](https://github.com/carboneio/carbone/stargazers)  
   Open-source document generator for producing standardized PDF travel itineraries, visa invitation letters, and expense summary packets.
 
-- **[OwnTracks Recorder](https://github.com/owntracks/recorder)** [![GitHub stars](https://img.shields.io/github/stars/owntracks/recorder?style=social&color=white)](https://github.com/owntracks/recorder/stargazers)  
+- **[OwnTracks Recorder](https://github.com/owntracks/recorder)** [![GitHub_Stars](https://img.shields.io/github/stars/owntracks/recorder?style=social&color=white)](https://github.com/owntracks/recorder/stargazers)  
   Open-source privacy-first location tracking system adaptable for opt-in employee duty-of-care check-ins and emergency safety monitoring during international business travel.
 
-- **[Cloud Carbon Footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint)** [![GitHub stars](https://img.shields.io/github/stars/cloud-carbon-footprint/cloud-carbon-footprint?style=social&color=white)](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint/stargazers)  
+- **[Cloud Carbon Footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint)** [![GitHub_Stars](https://img.shields.io/github/stars/cloud-carbon-footprint/cloud-carbon-footprint?style=social&color=white)](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint/stargazers)  
   Open-source emissions measurement framework adaptable for ESG reporting and Scope 3 sustainability analytics.
 
-- **[Amadeus Python SDK](https://github.com/amadeus4dev/amadeus-python)** [![GitHub stars](https://img.shields.io/github/stars/amadeus4dev/amadeus-python?style=social&color=white)](https://github.com/amadeus4dev/amadeus-python/stargazers)  
+- **[Amadeus Python SDK](https://github.com/amadeus4dev/amadeus-python)** [![GitHub_Stars](https://img.shields.io/github/stars/amadeus4dev/amadeus-python?style=social&color=white)](https://github.com/amadeus4dev/amadeus-python/stargazers)  
   Official open-source Python SDK for integrating live flight search, hotel offers, and airport/city lookup APIs into custom corporate travel portals.
 
 **Building a Custom Stack**: Combine **ERPNext / Odoo** (pre-trip approvals & per-diem accounting), **Amadeus SDK** (live flight/hotel search), **n8n** (itinerary email parsing & Slack alerts), **Paperless-ngx** (VAT folio & receipt capture), and **Metabase / Superset** (travel spend & Scope 3 analytics) for a sovereign Corporate Travel Management stack.
@@ -124,7 +124,7 @@ The global **Corporate Travel Management** sector is estimated at **$1.4 trillio
 
 1. Fork the repository.
 2. Add or edit entries in `README.md` (follow the existing table/list format).
-3. Include: name, official link, concise description, and pricing/free-tier or GitHub star badge details.
+3. Include: name, official link, concise description, and pricing/free-tier or GitHub Stars_Badge details.
 4. Submit a Pull Request with a short explanation.
 
 ---
