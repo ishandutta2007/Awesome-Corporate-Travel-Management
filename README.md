@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Navan (formerly TripActions)](https://navan.com)**  
-
-  All-in-one corporate travel and automated expense management platform featuring global flight/hotel inventory, dynamic policy guardrails, and virtual cards.
-
-
-
-- **[TravelPerk](https://travelperk.com)**  
-
-  Modern business travel management platform offering flexible booking cancellation (`FlexiPerk`), VAT recovery, carbon footprint tracking, and 24/7 traveler support.
-
-
-
-- **[SAP Concur (Concur Travel & Expense)](https://concur.com)**  
-
-  Enterprise travel and expense management suite integrating global GDS booking, complex multi-level approval workflows, duty-of-care alerts, and ERP accounting sync.
-
-
-
-- **[Rippling Travel](https://rippling.com)**  
-
-  Unified corporate travel management natively tied to Rippling HRIS and Spend so employee role, department, and location changes automatically enforce travel policies.
-
-
-
-- **[Spotnana](https://spotnana.com)**  
-
-  Cloud-native Travel-as-a-Service (TaaS) infrastructure platform connecting direct airline NDC feeds, global TMCs, and self-service corporate booking portals.
-
-
-
-- **[Brex Travel](https://brex.com)**  
-
-  Integrated business travel booking and corporate card platform offering group event travel, automated receipt matching, and policy-enforced virtual cards.
-
-
-
-- **[Ramp Travel](https://ramp.com)**  
-
-  Policy-driven corporate travel and expense platform embedding booking guardrails, automated itinerary capture, and per-diem reconciliation into Ramp Spend.
-
-
-
-- **[Egencia (by Amex GBT)](https://egencia.com)**  
-
-  Enterprise digital travel management company (TMC) providing negotiated corporate air/hotel rates, global risk management, and real-time traveler tracking.
-
-
-
-- **[AmTrav](https://amtrav.com)**  
-
-  Full-service business travel platform uniting online booking, unused ticket credit tracking, live travel advisor support, and centralized billing.
-
-
-
-- **[Lola.com (Acquired by Capital One)](https://capitalone.com)**  
-
-  Agile corporate travel and expense management pioneer known for mobile-first booking, simple budget caps, and automated itinerary alerts (whose team/tech now powers Capital One Business travel tools).
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[SAP Concur (Concur Travel & Expense)](https://concur.com)** | Enterprise travel and expense management suite integrating global GDS booking, complex multi-level approval workflows, duty-of-care alerts, and ERP accounting sync. | Base plan starts at ~$7/expense report (unlimited users); Plus starts at ~$11/expense report. | No self-serve free tier or standard free trial; offers guided sales demos and scheduled sandbox walkthroughs. | ~€36.8B annual revenue (parent SAP SE, FY 2025) |
+| **[Rippling Travel](https://rippling.com)** | Unified corporate travel management natively tied to Rippling HRIS and Spend so employee role, department, and location changes automatically enforce travel policies. | Core platform starts at $8/employee/month + $40/month base fee; $0 Rippling Travel booking fees with Rippling Corporate Card. | No standard free trial for core suites; 14-day trial for select IT modules; 6 months free for eligible US venture-backed startups. | $16.8B valuation ($1B+ ARR) |
+| **[Navan (formerly TripActions)](https://navan.com)** | All-in-one corporate travel and automated expense management platform featuring global flight/hotel inventory, dynamic policy guardrails, and virtual cards. | $0/month for travel booking; Expense Management starts at $15/user/month (after free tier). | Travel booking is free forever; Expense Management is free forever for the first 5 users. | $9.2B peak private valuation (Nasdaq: NAVN; ~$540M–$700M+ est. revenue) |
+| **[Ramp Travel](https://ramp.com)** | Policy-driven corporate travel and expense platform embedding booking guardrails, automated itinerary capture, and per-diem reconciliation into Ramp Spend. | Free plan at $0/user/month; Ramp Plus starts at $15/user/month + platform fee. | Free forever plan ($0/user/month) includes unlimited corporate cards, basic travel booking, and QuickBooks/Xero sync (excludes multi-entity & advanced ERP). | $8B+ peak valuation |
+| **[Egencia (by Amex GBT)](https://egencia.com)** | Enterprise digital travel management company (TMC) providing negotiated corporate air/hotel rates, global risk management, and real-time traveler tracking. | Management fees typically <4% of travel spend + per-transaction fees (avg. enterprise contracts ~$60,000+/year). | No standard free tier or self-serve free trial; requires formal sales engagement and contract commitment. | $5.4B combined Amex GBT valuation (~$650M+ quarterly revenue) |
+| **[Brex Travel](https://brex.com)** | Integrated business travel booking and corporate card platform offering group event travel, automated receipt matching, and policy-enforced virtual cards. | Essentials at $0/month; Premium starts at $12/user/month. | Essentials free forever plan ($0/month) includes individual travel booking, 1 local card program, and up to 2 entities (1 global). | $5.2B valuation |
+| **[TravelPerk](https://travelperk.com)** | Modern business travel management platform offering flexible booking cancellation (`FlexiPerk`), VAT recovery, carbon footprint tracking, and 24/7 traveler support. | Starter at $0/month + ~5% booking fee; Premium starts at $99/month + ~3% booking fee (Travel + Spend from $11/user/month). | Starter free forever plan ($0/month + ~5% booking fee) limited to 1 travel policy and 1 approval workflow. | $2.7B valuation (~$317M est. annual revenue) |
+| **[Spotnana](https://spotnana.com)** | Cloud-native Travel-as-a-Service (TaaS) infrastructure platform connecting direct airline NDC feeds, global TMCs, and self-service corporate booking portals. | Consumption-based or flat fee-per-trip model via enterprise/TMC quotes (no public flat-rate tier). | No self-serve free tier or free trial; requires enterprise onboarding and custom setup. | $1.11B valuation (~$55M–$60M+ est. annual revenue) |
+| **[Lola.com (Acquired by Capital One)](https://capitalone.com)** | Agile corporate travel and expense management pioneer known for mobile-first booking, simple budget caps, and automated itinerary alerts (whose team/tech now powers Capital One Business travel tools). | Legacy Lola mid-tier started ~$250/month; now Capital One Business Travel is $0/month (no booking fees) for eligible cardholders. | Free forever for eligible Capital One business cardholders (requires an active Capital One business card; no standalone free trial). | $100M+ peak valuation prior to Capital One acquisition |
+| **[AmTrav](https://amtrav.com)** | Full-service business travel platform uniting online booking, unused ticket credit tracking, live travel advisor support, and centralized billing. | Flexible monthly management subscription or pay-per-trip model (Value/Premium/Enterprise via quote; no setup fees). | Time-bound free trial/test environment for prospective corporate clients; no permanent free tier. | Private (1,000+ corporate clients; revenue/valuation undisclosed) |
 
 
 
